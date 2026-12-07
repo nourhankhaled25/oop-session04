@@ -1,0 +1,15 @@
+C:\Users\nour\source\repos\assignment 08\assignment 08\bin\Debug\net10.0\assignment 08.exe
+C:\Users\nour\source\repos\assignment 08\assignment 08\bin\Debug\net10.0\assignment 08.deps.json
+C:\Users\nour\source\repos\assignment 08\assignment 08\bin\Debug\net10.0\assignment 08.runtimeconfig.json
+C:\Users\nour\source\repos\assignment 08\assignment 08\bin\Debug\net10.0\assignment 08.dll
+C:\Users\nour\source\repos\assignment 08\assignment 08\bin\Debug\net10.0\assignment 08.pdb
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.AssemblyInfoInputs.cache
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.AssemblyInfo.cs
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.csproj.CoreCompileInputs.cache
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.dll
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\refint\assignment 08.dll
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.pdb
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignment 08.genruntimeconfig.cache
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\ref\assignment 08.dll
+C:\Users\nour\source\repos\assignment 08\assignment 08\obj\Debug\net10.0\assignme.F9D761EE.Up2Date
